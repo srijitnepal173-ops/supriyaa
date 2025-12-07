@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Message For You 💖</title>
+
+<style>
+body{
+  margin:0; padding:0; font-family:'Poppins', sans-serif;
+  background:linear-gradient(135deg,#ff94c2,#ff74a6,#ff4f8b);
+  background-size:300% 300%; animation:bg 10s ease infinite;
+  height:100vh; display:flex; justify-content:center; align-items:center;
+  color:white; text-align:center;
+}
+
+@keyframes bg {
+  0%{background-position:0 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0 50%}
+}
+
+.container{
+  background:rgba(255,255,255,0.15); padding:40px; max-width:700px;
+  border-radius:25px; backdrop-filter:blur(12px);
+  animation:fadeIn 1s ease;
+}
+
+img{
+  width:250px; border-radius:20px; margin-bottom:20px;
+  box-shadow:0 0 20px rgba(255,255,255,0.4);
+}
+
+button{
+  margin:10px; padding:14px 26px; border:none; border-radius:30px;
+  background:white; color:#ff2d79; font-weight:600; cursor:pointer; transition:0.3s;
+}
+button:hover{ transform:scale(1.08); background:#ffe6f1; }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <img src="index.jpeg" alt="Supriya">
+
+  <h1>A Message For You, Mero Supri💖</h1>
+  <p>I Love you soo much forever my love❤️. I am with you forever,we will do everything together
+    and make our life beautiful and memorable.I promise to be by your side through all of life's ups and downs.
+  </p>
+
+  <button onclick="window.location.href='index.html'">Back</button>
+  <button onclick="window.location.href='memory.html'">Next</button>
+</div>
+
+</body>
+</html>

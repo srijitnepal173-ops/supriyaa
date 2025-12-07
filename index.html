@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enter Password 💖</title>
+<style>
+  body {
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#ff9ccf,#ff6ea1,#ff84b1,#ff4f8b);
+    animation: gradientMove 10s linear infinite;
+  }
+
+  @keyframes gradientMove {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+  }
+
+  .box {
+    background: rgba(255,255,255,0.2);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    backdrop-filter: blur(10px);
+    color:white;
+    width:300px;
+  }
+
+  input {
+    width:90%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    margin-top:15px;
+  }
+
+  button {
+    margin-top:20px;
+    padding:12px 20px;
+    border:none;
+    border-radius:12px;
+    font-size:1rem;
+    font-weight:600;
+    background:#ff4f8b;
+    color:white;
+    cursor:pointer;
+    width:95%;
+    transition:0.3s;
+  }
+
+  button:hover {
+    transform:scale(1.05);
+  }
+
+  .error {
+    margin-top:15px;
+    color: yellow;
+    font-size:0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Enter Password 🔐</h2>
+  <input type="password" id="pass" placeholder="Password...">
+  <button onclick="checkPass()">Unlock</button>
+  <div class="error" id="errorMsg"></div>
+</div>
+
+<script>
+function checkPass() {
+  let p = document.getElementById("pass").value;
+  
+  // PASSWORD IS HERE
+  if (p === "i love you supriya") {
+    window.location.href = "first.html"; // go to your real page
+  } else {
+    document.getElementById("errorMsg").innerText = "Wrong password 💔";
+  }
+}
+</script>
+
+</body>
+</html>

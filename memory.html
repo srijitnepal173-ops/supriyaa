@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beautiful Moments 💗</title>
+
+<style>
+body{
+  margin:0; padding:0; font-family:'Poppins', sans-serif;
+  background:linear-gradient(135deg,#ff99cc,#ff6ea1,#ff4f8b);
+  background-size:300% 300%; animation:bg 12s ease infinite;
+  color:white; height:100vh; display:flex; justify-content:center; align-items:center;
+}
+
+@keyframes bg {
+  0%{background-position:0 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0 50%}
+}
+
+.container{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  background:rgba(255,255,255,0.15);
+  padding:35px;
+  border-radius:25px;
+  backdrop-filter:blur(12px);
+  max-width:900px;
+  animation:fadeIn 1.2s;
+}
+
+@keyframes fadeIn { 
+  from{opacity:0; transform:translateY(40px);} 
+  to{opacity:1;} 
+}
+
+img{
+  width:280px; 
+  border-radius:20px; 
+  box-shadow:0 0 20px rgba(255,255,255,0.4);
+}
+
+.text{
+  max-width:450px; 
+  font-size:1.2rem; 
+  line-height:1.6;
+}
+
+.buttons{
+  margin-top:15px;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+button{
+  padding:12px 24px; 
+  border:none; 
+  border-radius:30px;
+  background:white; 
+  color:#ff2d79; 
+  font-weight:600; 
+  cursor:pointer; 
+  transition:0.3s;
+}
+button:hover{ transform:scale(1.08); background:#ffe4f0; }
+
+/* 📱 MOBILE FIX — Stack image and text */
+@media (max-width: 768px){
+  body { height:auto; padding:30px 0; }
+
+  .container{
+    flex-direction:column;
+    text-align:center;
+    margin:20px;
+  }
+
+  img{
+    width:85%; 
+    max-width:330px;
+  }
+
+  .text{
+    max-width:100%;
+    font-size:1.1rem;
+  }
+
+  .buttons{
+    justify-content:center;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+  <img src="photo.jpg" alt="Memory">
+
+  <div class="text">
+    <p>
+      Supriya, every moment with you becomes a memory I want to keep forever.
+      You are someone who can turn an ordinary day into something beautiful.
+      Just talking to you makes me feel so happy.
+      Thank you for being such a wonderful part of my life.
+    </p>
+
+    <div class="buttons">
+      <button onclick="window.location.href='message.html'">Back</button>
+      <button onclick="window.location.href='thankyou.html'">Next</button>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You, Supriya ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+body{
+  margin:0; padding:0; font-family:'Poppins', sans-serif;
+  background:linear-gradient(135deg,#ff8fb8,#ff6d9d,#ff7fb1);
+  height:100vh; display:flex; justify-content:center; align-items:center;
+  animation:bg 12s ease infinite; background-size:300% 300%;
+  color:white; text-align:center;
+}
+
+@keyframes bg {
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.container{
+  padding:40px 30px; backdrop-filter:blur(14px); background:rgba(255,255,255,0.15);
+  border-radius:25px; box-shadow:0 0 25px rgba(0,0,0,0.2); max-width:650px;
+  animation:fadeIn 1.2s ease forwards;
+}
+@keyframes fadeIn {from{opacity:0; transform:scale(0.8);} to{opacity:1; transform:scale(1);}}
+
+button{
+  padding:14px 28px; background:white; border:none; border-radius:30px;
+  font-size:1.1rem; font-weight:600; cursor:pointer; color:#ff3c84; transition:0.3s;
+}
+button:hover{ transform:scale(1.08); background:#ffe6f0; }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+  <h1>For You, Supriya ❤️</h1>
+  <p>
+    Made by Srijit,  
+    just to bring a smile to your beautiful face.  
+    Every page is a small part of what I feel for you.
+  </p>
+
+  <button onclick="window.location.href='message.html'">Next ❤️</button>
+</div>
+
+</body>
+</html>
